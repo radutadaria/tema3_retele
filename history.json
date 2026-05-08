@@ -1,0 +1,34 @@
+{
+    "test_nou.txt": [
+        {
+            "operation": "upload",
+            "user": "student",
+            "timestamp": "2026-05-08 19:21:41"
+        },
+        {
+            "operation": "read_file",
+            "user": "student",
+            "timestamp": "2026-05-08 19:21:41"
+        },
+        {
+            "operation": "edit_file",
+            "user": "student",
+            "timestamp": "2026-05-08 19:21:41"
+        },
+        {
+            "operation": "download",
+            "user": "student",
+            "timestamp": "2026-05-08 19:21:41"
+        },
+        {
+            "operation": "rename_file din a.txt in b.txt",
+            "user": "student",
+            "timestamp": "2026-05-08 19:21:41"
+        },
+        {
+            "operation": "rename_file din b.txt in test_nou.txt",
+            "user": "student",
+            "timestamp": "2026-05-08 23:56:12"
+        }
+    ]
+}
